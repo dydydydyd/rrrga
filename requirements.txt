@@ -1,0 +1,7 @@
+numpy==2.5.1
+datasets==5.0.0
+bm25s==0.3.3
+faiss-cpu==1.14.3
+sentence-transformers==5.6.1
+scikit-learn==1.9.0
+openai==2.48.0

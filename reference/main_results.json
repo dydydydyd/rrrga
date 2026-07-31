@@ -1,0 +1,50 @@
+{
+  "public_597_reference": {
+    "description": "原实验中597条公开LitSearch查询的冻结结果，仅用于趋势对照",
+    "nDCG@10": {
+      "bm25": 0.4048905333,
+      "dense": 0.5955573130,
+      "rewrite": 0.5940162712
+    },
+    "dense_minus_bm25": {
+      "gain": 246,
+      "loss": 61,
+      "tie": 290,
+      "oracle": 0.6330277246
+    },
+    "rewrite_minus_dense": {
+      "gain": 59,
+      "loss": 75,
+      "tie": 463,
+      "oracle": 0.6191004485
+    }
+  },
+  "full_study_reference": {
+    "description": "1273条开发查询和冻结Test的聚合结果，不属于公开版精确复现范围",
+    "development_queries": 1273,
+    "development_nDCG@10": {
+      "bm25": 0.3082375274,
+      "dense": 0.4533131259,
+      "rewrite": 0.4545317077
+    },
+    "litsearch_only_router": {
+      "gate1": {
+        "r2": 0.0083904862,
+        "pearson": 0.1358835928,
+        "average_precision": 0.4182269450
+      },
+      "gate2": {
+        "r2": -0.1440135241,
+        "pearson": -0.0113668305,
+        "average_precision": 0.0813174034
+      }
+    },
+    "enhanced_test_queries": 108,
+    "enhanced_test_nDCG@10": {
+      "bm25": 0.4064671259,
+      "dense": 0.5889448148,
+      "rewrite": 0.5686462028
+    }
+  }
+}
+

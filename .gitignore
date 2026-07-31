@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+build/
+dist/
+
+# Editors and local settings
+.vscode/
+.idea/
+.DS_Store
+.env
+.env.*
+
+# Experiment data and generated files
+data/
+cache/
+models/
+outputs/
+results/
+tests/
+
+*.npy
+*.npz
+*.pt
+*.bin
+*.index
+*.log
